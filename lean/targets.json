@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-183419-2383-PrimeBeyondIndexedPrimeInShiftedProduct",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387",
+      "source": {
+        "revision": "80c35c9c2764b12d81b64b515211ad2a0167721f",
+        "path": "README.md",
+        "sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
+        "authors": [
+          "MaximkaRpeka123"
+        ],
+        "locator": "MathOverflow 518420, revision 3, paragraphs 1 and 2, notation and conjecture",
+        "prior_credit": "MaximkaRpeka123 posed this conjecture on MathOverflow. Shahrooz Janbaz edited the sentence about the finite check and Euro Vidal Sampaio edited the title."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?",
+          "title": "A prime divisor larger than the indexed prime",
+          "value": "One exception would disprove the conjecture. A density estimate can leave exceptional indices undecided."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 1$，记 $p_n$ 为第 $n$ 个素数，其中 $p_1=2$。整数 $2^n p_n+1$ 的最大素因子是否总严格大于 $p_n$？",
+          "title": "移位乘积是否总有超过所选素数的素因子？",
+          "value": "任何一个例外都能否定猜想。即使结论对密度为一的指标集成立，仍可能存在例外。"
+        }
+      }
+    }
+  }
 }
