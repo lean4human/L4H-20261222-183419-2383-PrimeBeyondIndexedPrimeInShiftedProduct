@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387",
-      "source": {
-        "revision": "80c35c9c2764b12d81b64b515211ad2a0167721f",
-        "path": "README.md",
-        "sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
-        "authors": [
-          "MaximkaRpeka123"
-        ],
-        "locator": "MathOverflow 518420, revision 3, paragraphs 1 and 2, notation and conjecture",
-        "prior_credit": "MaximkaRpeka123 posed this conjecture on MathOverflow. Shahrooz Janbaz edited the sentence about the finite check and Euro Vidal Sampaio edited the title."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?",
@@ -35,7 +23,43 @@
           "title": "移位乘积是否总有超过所选素数的素因子？",
           "value": "任何一个例外都能否定猜想。即使结论对密度为一的指标集成立，仍可能存在例外。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The index starts at one and has no upper bound. The comparison is strict. The divisor is allowed to equal the whole number.",
+        "correspondence": {
+          "conclusion": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?",
+          "correspondence": "Subtracting one from a positive index converts the author's enumeration to Mathlib's zero-based nth prime. The product plus one is greater than one. Its prime divisors form a finite nonempty set, so its maximum exceeds the threshold exactly when some prime divisor exceeds that threshold. The witness may depend on the index.",
+          "definitions": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+          "hypotheses": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+          "reviewer": "site-review-Hz5yGUfq2YpzqZkg5nrGniClV937WvpLj4ffY0G3bS0",
+          "scope": "The index starts at one and has no upper bound. The comparison is strict. The divisor is allowed to equal the whole number.",
+          "source_statement": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?"
+        },
+        "dependencies": "Natural number powers, prime enumeration, divisibility, primality and order.",
+        "domains": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+        "evidence": {
+          "audit_sha256": "7b0552386eed40c18d038b629f2db3ee35aa5174b88bca6a20c8b5af9342f021",
+          "owner_pull_request": 1,
+          "proposal_sha256": "470f79eb7038c584ef905e13fe2519148ef625b0bc48e9f00a002579de28cf41"
+        },
+        "nonvacuity": "The first index selects two and the number being tested is five.",
+        "preparer": "site-publication-80c35c9c2764b12d81b64b515211ad2a0167721f",
+        "reviewer": "site-review-Hz5yGUfq2YpzqZkg5nrGniClV937WvpLj4ffY0G3bS0",
+        "source_sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
+        "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387"
+      },
+      "source": {
+        "authors": [
+          "MaximkaRpeka123"
+        ],
+        "locator": "MathOverflow 518420, revision 3, paragraphs 1 and 2, notation and conjecture",
+        "path": "README.md",
+        "prior_credit": "MaximkaRpeka123 posed this conjecture on MathOverflow. Shahrooz Janbaz edited the sentence about the finite check and Euro Vidal Sampaio edited the title.",
+        "revision": "80c35c9c2764b12d81b64b515211ad2a0167721f",
+        "sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f"
+      },
+      "state": "ready",
+      "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387"
     }
   }
 }
