@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "n \\ge 1",
+      "id": "index",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$n$-th prime number",
+      "id": "enumeration",
+      "lean_fragment": "Nat.nth Nat.Prime (n - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "largest prime factor",
+      "id": "prime",
+      "lean_fragment": "∃ q : ℕ, Nat.Prime q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2^np_n+1",
+      "id": "product",
+      "lean_fragment": "q ∣ 2 ^ n * p + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": ">p_n",
+      "id": "strict",
+      "lean_fragment": "p < q",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-80c35c9c2764b12d81b64b515211ad2a0167721f",
+  "reading": {
+    "en": {
+      "contribution": "One exception would disprove the conjecture. A density estimate can leave exceptional indices undecided.",
+      "credit": "MaximkaRpeka123 posed this conjecture on MathOverflow. Shahrooz Janbaz edited the sentence about the finite check and Euro Vidal Sampaio edited the title.",
+      "motivation": "Can all the prime divisors of this number lie among the first primes through the indexed one?",
+      "statement": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?",
+      "title": "A prime divisor larger than the indexed prime"
+    },
+    "zh": {
+      "contribution": "任何一个例外都能否定猜想。即使结论对密度为一的指标集成立，仍可能存在例外。",
+      "credit": "MaximkaRpeka123 在 MathOverflow 提出猜想。Shahrooz Janbaz 修改了描述有限检验的句子，Euro Vidal Sampaio 修改了标题。",
+      "motivation": "这个数的所有素因子能否都不超过原先选取的素数？",
+      "statement": "对每个整数 $n\\ge 1$，记 $p_n$ 为第 $n$ 个素数，其中 $p_1=2$。整数 $2^n p_n+1$ 的最大素因子是否总严格大于 $p_n$？",
+      "title": "移位乘积是否总有超过所选素数的素因子？"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-183419-2383-PrimeBeyondIndexedPrimeInShiftedProduct",
+  "review_scope": {
+    "boundary_cases": "The index starts at one and has no upper bound. The comparison is strict. The divisor is allowed to equal the whole number.",
+    "correspondence": {
+      "conclusion": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?",
+      "correspondence": "Subtracting one from a positive index converts the author's enumeration to Mathlib's zero-based nth prime. The product plus one is greater than one. Its prime divisors form a finite nonempty set, so its maximum exceeds the threshold exactly when some prime divisor exceeds that threshold. The witness may depend on the index.",
+      "definitions": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+      "hypotheses": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+      "reviewer": "site-review-Hz5yGUfq2YpzqZkg5nrGniClV937WvpLj4ffY0G3bS0",
+      "scope": "The index starts at one and has no upper bound. The comparison is strict. The divisor is allowed to equal the whole number.",
+      "source_statement": "For each integer $n\\ge 1$, let $p_n$ be the $n$th prime, with $p_1=2$. Is the largest prime factor of $2^n p_n+1$ always strictly greater than $p_n$?"
+    },
+    "dependencies": "Natural number powers, prime enumeration, divisibility, primality and order.",
+    "domains": "Use the primes in strictly increasing order starting at $2$. For $m>1$, the notation $P^+(m)$ denotes its largest prime divisor. The exponential factor is $2^n$ and the summand $1$ is added to the entire product.",
+    "nonvacuity": "The first index selects two and the number being tested is five.",
+    "preparer": "site-publication-80c35c9c2764b12d81b64b515211ad2a0167721f",
+    "reviewer": "site-review-Hz5yGUfq2YpzqZkg5nrGniClV937WvpLj4ffY0G3bS0",
+    "source_sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
+    "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "MaximkaRpeka123"
+    ],
+    "locator": "MathOverflow 518420, revision 3, paragraphs 1 and 2, notation and conjecture",
+    "path": "README.md",
+    "prior_credit": "MaximkaRpeka123 posed this conjecture on MathOverflow. Shahrooz Janbaz edited the sentence about the finite check and Euro Vidal Sampaio edited the title.",
+    "revision": "80c35c9c2764b12d81b64b515211ad2a0167721f",
+    "sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f"
+  },
+  "source_digest": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
+  "sources": {
+    "README.md": {
+      "sha256": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Nth\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → \n    let p := Nat.nth Nat.Prime (n - 1)\n    ∃ q : ℕ, Nat.Prime q ∧ p < q ∧ q ∣ 2 ^ n * p + 1\n",
+    "state": "preparing",
+    "target_digest": "a1edcdf4c9aeb4b5fde941d48ca08871325cd0fa8c2882d280e8c201c3aa5387"
+  },
+  "target_id": "proposition"
+}

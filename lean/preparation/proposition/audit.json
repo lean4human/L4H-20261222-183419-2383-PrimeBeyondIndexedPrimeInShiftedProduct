@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The index one is included. The natural index zero is excluded before the prime index is used.",
+      "clause": "index",
+      "conclusion": "The existence of a suitable prime divisor is required at every admitted index, with the witness inside the index quantifier.",
+      "definitions": "The index is a natural number denoting both an exponent and a one-based positive prime position in the source.",
+      "dependencies": "Natural indices represent the same domain as the positive integers in the question after imposing the lower bound.",
+      "hypotheses": "The index lower bound is exactly one. There is no restrictive upper bound in this statement.",
+      "nonvacuity": "The first index is a concrete permitted instance, giving the first prime and the shifted product of value five.",
+      "quantifiers": "The Lean statement universally quantifies natural indices and then guards each instance by positivity.",
+      "scope_and_credit": "The bound comes directly from the opening conjecture sentence in the body applicable to revision three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first position accesses the zero index of the increasing prime enumeration, yielding the prime two.",
+      "clause": "enumeration",
+      "conclusion": "The indexed prime appears unchanged as both the multiplicative factor and the divisor-comparison threshold.",
+      "definitions": "Mathlib's natural prime enumeration is zero-based, so subtracting one gives the one-based prime position in the source.",
+      "dependencies": "The reviewed Prime.Nth module supplies the natural-number enumeration and indexes the predicate of being prime.",
+      "hypotheses": "Index positivity ensures that subtraction is the intended offset and does not identify zero with a positive index.",
+      "nonvacuity": "For the next admissible index the enumeration uses its next entry, the prime three. It is not a free prime parameter.",
+      "quantifiers": "The indexed prime is a function of the universally quantified input, fixed before choosing the prime-divisor witness.",
+      "scope_and_credit": "The original notation paragraph specifies the nth prime. The proposal explicitly identifies two as the first prime.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The divisibility conjunct excludes unrelated large primes, while the primality conjunct excludes composite divisors.",
+      "clause": "prime",
+      "conclusion": "Some prime divisor strictly above the threshold exists exactly when the largest prime divisor exceeds that threshold.",
+      "definitions": "A number greater than one has a finite nonempty set of prime divisors, so that set has a largest element.",
+      "dependencies": "The equivalence uses only the maximum of the finite nonempty set of prime divisors of the same integer.",
+      "hypotheses": "The indexed prime is positive and the exponential factor is positive, ensuring the shifted product exceeds one.",
+      "nonvacuity": "At the first index the complete shifted product is five, which itself is a prime witness greater than two.",
+      "quantifiers": "For each valid index the conclusion introduces one natural-number witness with both primality and divisibility.",
+      "scope_and_credit": "The witness formulation unfolds the largest-divisor comparison written in the author's first two paragraphs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the unshifted product is four and the shift gives five, fixing the intended grouping.",
+      "clause": "product",
+      "conclusion": "The prime witness must divide that exact shifted product, with the addition outside the multiplication.",
+      "definitions": "The shifted product is formed by taking the stated exponential power, multiplying by the indexed prime, and then adding one.",
+      "dependencies": "The assigned Lean declaration uses natural exponentiation, multiplication and addition in the same order as the source.",
+      "hypotheses": "The expression uses natural arithmetic on positive input and introduces no condition on how the prime divisor is found.",
+      "nonvacuity": "The product stays greater than one for every admitted index and is eligible for the source's greatest-prime-divisor notation.",
+      "quantifiers": "The same index is used in the base-two exponent and in choosing the indexed prime for the multiplicative factor.",
+      "scope_and_credit": "The displayed conjecture fixes the exponential factor and a shift of one. The bilingual assumptions retain the grouping.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality with the indexed prime would not satisfy the statement. The word greater in both languages preserves this boundary.",
+      "clause": "strict",
+      "conclusion": "Since the largest prime divisor is at least the witness, the witness guarantees a strict comparison for the largest prime divisor too.",
+      "definitions": "The Lean relation compares the indexed prime with the witness using strict order on natural numbers.",
+      "dependencies": "The proof obligation does not assume a general result about such divisors or claim the conjecture is already proved.",
+      "hypotheses": "The witness must simultaneously be a prime divisor. Its strict size cannot be supplied by a different number.",
+      "nonvacuity": "Five exceeds the first indexed prime two, so the strict comparison is satisfiable in the first instance.",
+      "quantifiers": "The inequality is applied to the individual prime-divisor witness for each admissible index.",
+      "scope_and_credit": "The strict greater-than comparison is written in the source display and preserved in both proposed languages.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "470f79eb7038c584ef905e13fe2519148ef625b0bc48e9f00a002579de28cf41",
+  "repository": "lean4human/L4H-20261222-183419-2383-PrimeBeyondIndexedPrimeInShiftedProduct",
+  "reviewer_operation": "site-review-Hz5yGUfq2YpzqZkg5nrGniClV937WvpLj4ffY0G3bS0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five clauses cover the universal positive index, the one-based enumeration of primes, the primality and divisibility of the witness, the exact shifted product and the strict comparison. The existential Lean conclusion is equivalent to the source's largest-prime-factor inequality because the original positive integer is greater than one and has a finite nonempty collection of prime divisors.",
+  "source_digest": "def16749695f74aac6775011db821d72b804d134f92e35bde0c305670edd609f",
+  "target_id": "proposition"
+}
